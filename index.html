@@ -326,7 +326,14 @@
   .proj-body h3 { font-size: 17px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 8px; }
   .proj-body p { font-size: 13.5px; color: var(--ink-mid); line-height: 1.6; flex: 1; margin-bottom: 16px; }
   .proj-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-  .tag { font-size: 11.5px; font-weight: 500; color: var(--ink-mid); background: var(--bg-soft); border: 1px solid var(--line); padding: 4px 10px; border-radius: 999px; }
+  .tag { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 500; color: var(--ink-mid); background: var(--bg-soft); border: 1px solid var(--line); padding: 5px 11px; border-radius: 999px; transition: color .2s, border-color .2s; }
+  .tag .ic {
+    width: 14px; height: 14px; flex-shrink: 0; background: currentColor; opacity: .92;
+    -webkit-mask: var(--ic) center / contain no-repeat; mask: var(--ic) center / contain no-repeat;
+  }
+  .skill-card .tag:hover { color: var(--ink); border-color: var(--line-strong); }
+  .ic-sql { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3zM4 8.5C5.7 9.7 8.7 10.5 12 10.5s6.3-.8 8-2v3c0 1.7-3.6 3-8 3s-8-1.3-8-3v-3zM4 15c1.7 1.2 4.7 2 8 2s6.3-.8 8-2v3c0 1.7-3.6 3-8 3s-8-1.3-8-3v-3z'/%3E%3C/svg%3E"); }
+  .ic-api { --ic: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 7h10l-2.3-2.3 1.4-1.4L21.8 8 16.1 13.7l-1.4-1.4L17 10H7V7zm10 10H7l2.3 2.3-1.4 1.4L2.2 16 7.9 10.3l1.4 1.4L7 14h10v3z'/%3E%3C/svg%3E"); }
   .proj-link { display: inline-flex; align-items: center; gap: 7px; font-size: 13.5px; font-weight: 600; color: var(--accent-ink); }
   .proj-link svg { transition: transform .22s; }
   .proj:hover .proj-link svg { transform: translate(3px,-3px); }
@@ -752,19 +759,49 @@
     <div class="skill-grid">
       <div class="skill-card reveal">
         <h4>Languages</h4>
-        <div class="skill-list"><span class="tag">JavaScript</span><span class="tag">TypeScript</span><span class="tag">C#</span><span class="tag">SQL</span><span class="tag">HTML / CSS</span></div>
+        <div class="skill-list">
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/javascript')"></i>JavaScript</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/typescript')"></i>TypeScript</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-plain.svg')"></i>C#</span>
+          <span class="tag"><i class="ic ic-sql"></i>SQL</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/html5')"></i>HTML / CSS</span>
+        </div>
       </div>
       <div class="skill-card reveal">
         <h4>Front-end</h4>
-        <div class="skill-list"><span class="tag">React.js</span><span class="tag">Next.js</span><span class="tag">AngularJS</span><span class="tag">Tailwind</span><span class="tag">jQuery</span></div>
+        <div class="skill-list">
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/react')"></i>React.js</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/nextdotjs')"></i>Next.js</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/angular')"></i>AngularJS</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/tailwindcss')"></i>Tailwind</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/jquery')"></i>jQuery</span>
+        </div>
       </div>
       <div class="skill-card reveal">
         <h4>Back-end &amp; databases</h4>
-        <div class="skill-list"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">ASP.NET Core</span><span class="tag">Entity Framework</span><span class="tag">REST API</span><span class="tag">MSSQL</span><span class="tag">PostgreSQL</span><span class="tag">MongoDB</span><span class="tag">Supabase</span></div>
+        <div class="skill-list">
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/nodedotjs')"></i>Node.js</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/nestjs')"></i>NestJS</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/dotnet')"></i>ASP.NET Core</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/dotnet')"></i>Entity Framework</span>
+          <span class="tag"><i class="ic ic-api"></i>REST API</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg')"></i>MSSQL</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/postgresql')"></i>PostgreSQL</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/mongodb')"></i>MongoDB</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/supabase')"></i>Supabase</span>
+        </div>
       </div>
       <div class="skill-card reveal">
         <h4>DevOps &amp; tools</h4>
-        <div class="skill-list"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">AWS</span><span class="tag">Vercel</span><span class="tag">Railway</span><span class="tag">Postman</span><span class="tag">Figma</span></div>
+        <div class="skill-list">
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/git')"></i>Git</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/github')"></i>GitHub</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg')"></i>AWS</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/vercel')"></i>Vercel</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/railway')"></i>Railway</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/postman')"></i>Postman</span>
+          <span class="tag"><i class="ic" style="--ic:url('https://cdn.simpleicons.org/figma')"></i>Figma</span>
+        </div>
       </div>
     </div>
   </div>
