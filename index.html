@@ -335,7 +335,9 @@
     background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 30%, transparent) 1px, transparent 0);
     background-size: 18px 18px; opacity: .4;
   }
+  .proj-top .proj-ic { position: relative; z-index: 1; color: var(--accent-ink); }
   .proj-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+  .proj-meta { font-family: 'JetBrains Mono', monospace; font-size: 11.5px; color: var(--ink-low); margin: -3px 0 10px; }
   .proj-body h3 { font-size: 17px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 8px; }
   .proj-body p { font-size: 13.5px; color: var(--ink-mid); line-height: 1.6; flex: 1; margin-bottom: 16px; }
   .proj-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
@@ -466,6 +468,7 @@
         <li><a href="#services">Services</a></li>
         <li><a href="#systems">Systems</a></li>
         <li><a href="#work">Work</a></li>
+        <li><a href="#hardware">Electronics</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -716,8 +719,59 @@
   </div>
 </section>
 
+<!-- ELECTRONICS PROJECTS -->
+<section id="hardware" style="background: var(--bg-soft);">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-tag">Electronics &amp; embedded</div>
+      <h2 class="sec-title">Hardware I've built.</h2>
+      <p class="sec-sub">Before the web work, an Electronics Engineering degree — embedded monitoring, power electronics and industrial automation, built with real hardware.</p>
+    </div>
+    <div class="projects">
+      <div class="proj reveal">
+        <div class="proj-top">
+          <svg class="proj-ic" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        </div>
+        <div class="proj-body">
+          <h3>Pipe-Pressure Data Logger</h3>
+          <div class="proj-meta">PDAM Kota Malang · Engineering Intern · 2021</div>
+          <p>A smartphone-connected data logger for remote monitoring of water-pipe pressure at Istana Dieng Estate, Malang — plus a study of SCADA principles for citywide pipe infrastructure.</p>
+          <div class="proj-tags"><span class="tag">Microcontroller</span><span class="tag">Sensors</span><span class="tag">Wireless</span><span class="tag">SCADA</span></div>
+          <span class="proj-link muted">Internship project · remote monitoring</span>
+        </div>
+      </div>
+
+      <div class="proj reveal">
+        <div class="proj-top">
+          <svg class="proj-ic" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M3.6 3.6l2.1 2.1M18.3 18.3l2.1 2.1M1.5 12h3M19.5 12h3M3.6 20.4l2.1-2.1M18.3 5.7l2.1-2.1"/></svg>
+        </div>
+        <div class="proj-body">
+          <h3>Solar MPPT — SEPIC Converter</h3>
+          <div class="proj-meta">Final-year thesis · State Polytechnic of Malang · 2022</div>
+          <p>Maximum-power-point tracking for a partially-shaded PV series using the Perturb &amp; Observe algorithm on a SEPIC topology converter — squeezing more output from solar panels under uneven shade.</p>
+          <div class="proj-tags"><span class="tag">Power Electronics</span><span class="tag">MPPT</span><span class="tag">SEPIC</span><span class="tag">PV / Solar</span></div>
+          <span class="proj-link muted">Thesis · hardware prototype</span>
+        </div>
+      </div>
+
+      <div class="proj reveal">
+        <div class="proj-top">
+          <svg class="proj-ic" width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5" rx=".5"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+        </div>
+        <div class="proj-body">
+          <h3>Industrial PLC Control</h3>
+          <div class="proj-meta">BNSP certified · ID C383.08321.2022 · 2022</div>
+          <p>Hands-on ladder-logic automation and control, certified by BNSP in Advanced PLC Operations — the foundation for wiring, controlling and maintaining industrial systems.</p>
+          <div class="proj-tags"><span class="tag">PLC</span><span class="tag">Ladder Logic</span><span class="tag">Automation</span><span class="tag">Control Systems</span></div>
+          <span class="proj-link muted">Competency · BNSP certified</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ABOUT -->
-<section id="about" style="background: var(--bg-soft);">
+<section id="about">
   <div class="container">
     <div class="sec-head reveal">
       <div class="sec-tag">About</div>
