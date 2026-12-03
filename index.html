@@ -317,6 +317,11 @@
     border-bottom: 1px solid var(--line); display: grid; place-items: center;
   }
   .proj-top .glyph { font-weight: 800; font-size: 40px; letter-spacing: -.04em; color: var(--accent-ink); opacity: .9; }
+  .proj-top .proj-logo {
+    position: relative; z-index: 1; width: 90px; height: 90px; border-radius: 50%;
+    background: #fff; padding: 12px; object-fit: contain;
+    box-shadow: 0 6px 18px -6px rgba(17,17,20,0.25); border: 1px solid var(--line);
+  }
   .proj-top::before {
     content:''; position: absolute; inset: 0;
     background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 30%, transparent) 1px, transparent 0);
@@ -645,7 +650,7 @@
     </div>
     <div class="projects">
       <a href="https://inventaris-apps-4jew.vercel.app/login" target="_blank" rel="noopener" class="proj reveal">
-        <div class="proj-top"><span class="glyph">SIG</span></div>
+        <div class="proj-top"><img class="proj-logo" src="assets/logo-tusam.png" alt="Logo Tusam Hutani Lestari" loading="lazy"/></div>
         <div class="proj-body">
           <h3>Sistem Informasi Produksi Getah</h3>
           <p>Production system for tracking rubber-latex output, inventory and reporting — built for plantation operations.</p>
@@ -668,8 +673,8 @@
         </div>
       </a>
 
-      <a href="https://www.tusamhutanlestari.com/" target="_blank" rel="noopener" class="proj reveal">
-        <div class="proj-top"><span class="glyph">THL</span></div>
+      <a href="https://www.tusamhutanilestari.com/" target="_blank" rel="noopener" class="proj reveal">
+        <div class="proj-top"><img class="proj-logo" src="assets/logo-tusam.png" alt="Logo Tusam Hutani Lestari" loading="lazy"/></div>
         <div class="proj-body">
           <h3>Tusam Hutani Lestari</h3>
           <p>Official company profile for a forestry enterprise — responsive layouts, clean information architecture and brand-aligned visuals.</p>
@@ -681,7 +686,7 @@
       </a>
 
       <div class="proj reveal">
-        <div class="proj-top"><span class="glyph">SPS</span></div>
+        <div class="proj-top"><img class="proj-logo" src="assets/logo-tusam.png" alt="Logo Tusam Hutani Lestari" loading="lazy"/></div>
         <div class="proj-body">
           <h3>Sistem Pengarsipan Surat Digital</h3>
           <p>Digital mail-archiving system with role-based access control and full-text search. Built end-to-end at PT Tusam Hutani Lestari.</p>
