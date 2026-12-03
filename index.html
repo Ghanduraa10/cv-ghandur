@@ -322,6 +322,14 @@
     background: #fff; padding: 12px; object-fit: contain;
     box-shadow: 0 6px 18px -6px rgba(17,17,20,0.25); border: 1px solid var(--line);
   }
+  .proj-top.shot { background: none; padding: 0; }
+  .proj-top.shot::before { display: none; }
+  .proj-shot { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .proj-top.shot .proj-badge {
+    position: absolute; left: 14px; bottom: 12px; z-index: 2;
+    width: 40px; height: 40px; border-radius: 50%; background: #fff; padding: 5px;
+    object-fit: contain; box-shadow: 0 4px 12px -3px rgba(17,17,20,0.35); border: 1px solid rgba(255,255,255,0.6);
+  }
   .proj-top::before {
     content:''; position: absolute; inset: 0;
     background-image: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--accent) 30%, transparent) 1px, transparent 0);
@@ -674,7 +682,10 @@
       </a>
 
       <a href="https://www.tusamhutanilestari.com/" target="_blank" rel="noopener" class="proj reveal">
-        <div class="proj-top"><img class="proj-logo" src="assets/logo-tusam.png" alt="Logo Tusam Hutani Lestari" loading="lazy"/></div>
+        <div class="proj-top shot">
+          <img class="proj-shot" src="assets/tusam-site.jpg" alt="Tampilan situs Tusam Hutani Lestari" loading="lazy"/>
+          <img class="proj-badge" src="assets/logo-tusam.png" alt="" aria-hidden="true" loading="lazy"/>
+        </div>
         <div class="proj-body">
           <h3>Tusam Hutani Lestari</h3>
           <p>Official company profile for a forestry enterprise — responsive layouts, clean information architecture and brand-aligned visuals.</p>
